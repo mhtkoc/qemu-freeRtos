@@ -1,0 +1,7 @@
+CompileFlags:
+  Add:
+    - -Ic:/Users/muham/Desktop/qemu-freeRtos
+    - -Ic:/Users/muham/Desktop/qemu-freeRtos/FreeRTOS/include
+    - -Ic:/Users/muham/Desktop/qemu-freeRtos/FreeRTOS/portable/GCC/ARM_CM4F
+    - --target=arm-none-eabi
+    - -mcpu=cortex-m4
