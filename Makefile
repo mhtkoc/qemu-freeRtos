@@ -15,13 +15,17 @@ SRCS = \
     FreeRTOS/list.c \
     FreeRTOS/queue.c \
     FreeRTOS/portable/GCC/ARM_CM4F/port.c \
-    FreeRTOS/portable/MemMang/heap_4.c
+    FreeRTOS/portable/MemMang/heap_4.c \
+    learn-rtos/src/multitasking_test.c \
+    learn-rtos/src/mps2-an386.c \
+    learn-rtos/src/queue_test.c
 
 # Dahil Edilecek Dizinler (Include Paths)
 INCLUDES = \
     -I. \
     -IFreeRTOS/include \
-    -IFreeRTOS/portable/GCC/ARM_CM4F
+    -IFreeRTOS/portable/GCC/ARM_CM4F \
+    -Ilearn-rtos/inc
 
 # Derleyici Bayrakları (Cortex-M4)
 # CFLAGS  = -mcpu=cortex-m4 -mthumb -mfloat-abi=soft
