@@ -18,7 +18,8 @@ SRCS = \
     FreeRTOS/portable/MemMang/heap_4.c \
     learn-rtos/src/multitasking_test.c \
     learn-rtos/src/mps2-an386.c \
-    learn-rtos/src/queue_test.c
+    learn-rtos/src/queue_test.c \
+    learn-rtos/src/semaphore_test.c
 
 # Dahil Edilecek Dizinler (Include Paths)
 INCLUDES = \
