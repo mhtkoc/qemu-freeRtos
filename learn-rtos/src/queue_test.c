@@ -43,7 +43,6 @@ void vReceiverTask(void *pvParameters)
 
 void queue_test(void)
 {
-    uart_init();
     uart_puts("\n>>> QEMU FreeRTOS Queue (Kuyruk) Testi <<< \n\n");
 
     /* 5 eleman kapasiteli 'int' kuyruğu oluşturuluyor */

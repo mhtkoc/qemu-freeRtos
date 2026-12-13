@@ -8,7 +8,7 @@
 #define UART0_STATE (*((volatile uint32_t *)(UART0_BASE + 0x04)))
 #define UART0_CTRL (*((volatile uint32_t *)(UART0_BASE + 0x08)))
 
-void uart_init(void);
+void uart0_init(void);
 void uart_putc(char c);
 void uart_puts(const char *str);
 void uart_send_num(int num);

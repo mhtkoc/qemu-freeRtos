@@ -28,7 +28,6 @@ void vLowPriorityTask(void *pvParameters)
 
 void multitasking_test(void)
 {
-    uart_init();
     uart_puts("\n>>> QEMU FreeRTOS Coklu Gorev Testi <<< \n\n");
 
     /* Görevlerin Oluşturulması */
